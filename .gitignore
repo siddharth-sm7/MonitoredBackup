@@ -1,0 +1,25 @@
+# Build artifacts
+*.o
+*.a
+*.so
+
+# Executables
+test_phase1
+test_phase2
+test_phase3
+
+# Temporary files
+/tmp/
+*.tmp
+*.swp
+*.swo
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
+*.code-workspace
+
+# Backup files
+*~
+*.bak
