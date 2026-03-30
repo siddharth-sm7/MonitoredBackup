@@ -23,3 +23,8 @@ test_phase3
 # Backup files
 *~
 *.bak
+backup_dest/
+backup_snapshot.txt
+backup.log
+testfile.txt
+testfile2.txt
